@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "author": "Kenette Roeven Saylo",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-esp32-devkit-v1",
+      "id": "esp",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "pot1",
+      "top": -80,
+      "left": 180,
+      "attrs": { "label": "pH (0-14)" }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "pot2",
+      "top": 80,
+      "left": 180,
+      "attrs": { "label": "Moisture (0-100)" }
+    }
+  ],
+  "connections": [
+    [ "esp:34", "pot1:SIG", "green", [ "v0" ] ],
+    [ "esp:35", "pot2:SIG", "green", [ "v0" ] ],
+    [ "esp:GND.1", "pot1:GND", "black", [] ],
+    [ "esp:GND.1", "pot2:GND", "black", [] ],
+    [ "esp:3V3", "pot1:VCC", "red", [] ],
+    [ "esp:3V3", "pot2:VCC", "red", [] ]
+  ],
+  "serialMonitor": { "display": "always" }
+}

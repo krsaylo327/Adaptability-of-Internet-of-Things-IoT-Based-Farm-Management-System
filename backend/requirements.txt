@@ -1,0 +1,5 @@
+flask
+paho-mqtt
+scikit-learn
+joblib
+pandas
